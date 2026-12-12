@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دليل التطبيقات</title>
+<meta name="claude:search" content="دليل عربي فاخر لأشهر التطبيقات والمواقع مع روابطها الرسمية. فيه بحث فوري وتصنيفات ومفضلة تُحفظ في المتصفح ووضع داكن وفاتح. تصميم كحلي وذهبي يشبه أدلة التطبيقات وقوائم المواقع.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#F3F5FA;--surface:#FFFFFF;--ink:#111A33;--muted:#53617F;--line:#DCE2EE;
+  --gold:#9A6A14;--gold2:#D9A441;--on-gold:#FFFFFF;--glow:rgba(169,118,27,.12);
+  --head:"Reem Kufi","Segoe UI",Tahoma,sans-serif;
+  --body:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0A1020;--surface:#121A30;--ink:#EEF1F8;--muted:#9AA7C4;--line:#24304F;--gold:#E6B655;--gold2:#F6DE9B;--on-gold:#1A1405;--glow:rgba(230,182,85,.14)}
+}
+:root[data-theme="dark"]{--bg:#0A1020;--surface:#121A30;--ink:#EEF1F8;--muted:#9AA7C4;--line:#24304F;--gold:#E6B655;--gold2:#F6DE9B;--on-gold:#1A1405;--glow:rgba(230,182,85,.14)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;color:var(--ink);font:400 1.05rem/1.7 var(--body);background:radial-gradient(60rem 28rem at 50% -8rem,var(--glow),transparent 70%),var(--bg);min-height:100vh}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:68rem;margin:auto;padding:0 1rem}
+.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 0}
+.logo{font:700 1.2rem var(--head);color:var(--gold)}
+button{font:inherit;color:inherit;cursor:pointer}
+.theme{background:transparent;border:1px solid var(--line);border-radius:99px;padding:.35rem 1rem}
+.hero{text-align:center;padding:2.5rem 0 1.5rem}
+.hero h1{font:700 clamp(2.4rem,9vw,4.6rem)/1.15 var(--head);margin:0 0 .6rem;background:linear-gradient(120deg,var(--gold),var(--gold2) 50%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:0 auto 1.6rem;max-width:34rem;color:var(--muted)}
+.search{display:block;max-width:34rem;margin:auto}
+.search input{width:100%;font:inherit;color:inherit;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:.9rem 1.2rem;box-shadow:0 8px 30px -12px rgba(0,0,0,.35)}
+.search input:focus{border-color:var(--gold);outline:0;box-shadow:0 0 0 4px var(--glow)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:1.4rem 0 .6rem}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:.3rem 1rem;font-weight:500}
+.chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--gold),var(--gold2));color:var(--on-gold);border-color:transparent;font-weight:700}
+.count{text-align:center;color:var(--muted);font-size:.95rem;margin:0 0 1.2rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));padding-bottom:3rem}
+.card{position:relative;display:flex;gap:.9rem;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.1rem}
+@media (prefers-reduced-motion:no-preference){.card{transition:transform .2s,border-color .2s,box-shadow .2s}.card:hover{transform:translateY(-4px)}}
+.card:hover{border-color:var(--gold);box-shadow:0 14px 34px -16px var(--gold)}
+.mono{flex:none;width:3rem;height:3rem;border-radius:14px;display:grid;place-items:center;font:700 1.5rem var(--head);color:var(--on-gold);background:linear-gradient(140deg,var(--gold),var(--gold2))}
+.card h3{margin:0;font:700 1.15rem var(--head)}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0;border-radius:16px}
+.card p{margin:.1rem 0 .5rem;color:var(--muted);font-size:.95rem}
+.tag{font-size:.8rem;color:var(--gold);border:1px solid var(--line);border-radius:99px;padding:.05rem .65rem}
+.fav{position:absolute;top:.6rem;inset-inline-end:.7rem;z-index:2;background:none;border:0;font-size:1.4rem;line-height:1;color:var(--muted);padding:.3rem}
+.fav[aria-pressed="true"]{color:var(--gold)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:3rem 0}
+footer{text-align:center;color:var(--muted);padding:1.5rem 1rem 2.5rem;border-top:1px solid var(--line);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="logo">دليل التطبيقات</span>
+    <button class="theme" id="theme" type="button" aria-pressed="false">الوضع الداكن</button>
+  </div>
+
+  <header class="hero">
+    <h1>كل تطبيقاتك في مكان واحد</h1>
+    <p>أشهر التطبيقات والمواقع بروابطها الرسمية. ابحث، صنّف، واحفظ مفضلتك.</p>
+    <label class="search"><span hidden>ابحث عن تطبيق</span>
+      <input id="q" type="search" placeholder="ابحث عن تطبيق..." autocomplete="off">
+    </label>
+    <div class="chips" id="chips" role="group" aria-label="التصنيفات"></div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+  </header>
+
+  <main><div class="grid" id="grid"></div></main>
+</div>
+<footer>انقر على أي بطاقة لفتح الموقع في تبويب جديد. المفضلة تُحفظ على جهازك.</footer>
+
+<script>
+var cats=[['all','الكل'],['fav','★ المفضلة'],['social','التواصل'],['msg','المراسلة'],['media','فيديو وموسيقى'],['google','جوجل'],['games','الألعاب'],['shop','التسوق']];
+var names={social:'التواصل',msg:'المراسلة',media:'فيديو وموسيقى',google:'جوجل',games:'الألعاب',shop:'التسوق'};
+var apps=[
+['إنستغرام','social','صور وقصص وفيديوهات قصيرة','https://www.instagram.com'],
+['فيسبوك','social','الشبكة الاجتماعية الأشهر','https://www.facebook.com'],
+['إكس','social','أخبار وتغريدات لحظة بلحظة','https://x.com'],
+['تيك توك','social','مقاطع فيديو قصيرة وترندات','https://www.tiktok.com'],
+['سناب شات','social','رسائل وقصص تختفي','https://www.snapchat.com'],
+['لينكد إن','social','شبكة المهنيين والوظائف','https://www.linkedin.com'],
+['واتساب','msg','مراسلة ومكالمات مجانية','https://web.whatsapp.com'],
+['تيليغرام','msg','رسائل سريعة وقنوات ومجموعات','https://web.telegram.org'],
+['يوتيوب','media','أكبر منصة فيديو في العالم','https://www.youtube.com'],
+['نتفليكس','media','أفلام ومسلسلات حسب الطلب','https://www.netflix.com'],
+['سبوتيفاي','media','ملايين الأغاني والبودكاست','https://www.spotify.com'],
+['أنغامي','media','موسيقى عربية وعالمية','https://www.anghami.com'],
+['جيميل','google','بريد إلكتروني منظم وآمن','https://mail.google.com'],
+['خرائط جوجل','google','الاتجاهات والأماكن القريبة','https://maps.google.com'],
+['جوجل درايف','google','تخزين ملفاتك ومشاركتها','https://drive.google.com'],
+['ببجي موبايل','games','قتال جماعي على الجوال','https://www.pubgmobile.com'],
+['روبلوكس','games','ملايين الألعاب من صنع اللاعبين','https://www.roblox.com'],
+['فورتنايت','games','باتل رويال وبناء','https://www.fortnite.com'],
+['ستيم','games','متجر ألعاب الكمبيوتر','https://store.steampowered.com'],
+['أمازون','shop','تسوق كل شيء تقريباً','https://www.amazon.com'],
+['علي إكسبرس','shop','منتجات بأسعار منافسة','https://www.aliexpress.com']
+];
+var favs={},cat='all',q='';
+try{favs=JSON.parse(localStorage.getItem('favs')||'{}')||{}}catch(e){favs={}}
+var grid=document.getElementById('grid'),count=document.getElementById('count'),chips=document.getElementById('chips');
+
+function drawChips(){
+  chips.innerHTML=cats.map(function(c){return '<button class="chip" type="button" data-c="'+c[0]+'" aria-pressed="'+(cat===c[0])+'">'+c[1]+'</button>'}).join('');
+}
+function draw(){
+  var list=apps.filter(function(a){
+    var inCat=cat==='all'||(cat==='fav'?favs[a[0]]:a[1]===cat);
+    return inCat&&(a[0]+' '+a[2]).toLowerCase().indexOf(q)>-1;
+  });
+  grid.innerHTML=list.length?list.map(function(a){
+    var f=!!favs[a[0]];
+    return '<article class="card"><span class="mono" aria-hidden="true">'+a[0].charAt(0)+'</span><div><h3><a href="'+a[3]+'" target="_blank" rel="noopener">'+a[0]+'</a></h3><p>'+a[2]+'</p><span class="tag">'+names[a[1]]+'</span></div>'
+      +'<button class="fav" type="button" data-n="'+a[0]+'" aria-pressed="'+f+'" aria-label="المفضلة: '+a[0]+'">'+(f?'★':'☆')+'</button></article>';
+  }).join(''):'<p class="empty">لا نتائج مطابقة. جرّب كلمة أخرى أو تصنيفاً آخر.</p>';
+  count.textContent='عرض '+list.length+' من '+apps.length+' تطبيق';
+}
+document.getElementById('q').addEventListener('input',function(e){q=e.target.value.trim().toLowerCase();draw()});
+chips.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;drawChips();draw()});
+grid.addEventListener('click',function(e){
+  var b=e.target.closest('.fav');if(!b)return;
+  var n=b.dataset.n;if(favs[n])delete favs[n];else favs[n]=1;
+  try{localStorage.setItem('favs',JSON.stringify(favs))}catch(x){}
+  draw();
+});
+
+var root=document.documentElement,tb=document.getElementById('theme');
+function dark(){var t=root.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function paint(){var d=dark();tb.setAttribute('aria-pressed',String(d));tb.textContent=d?'الوضع الفاتح':'الوضع الداكن'}
+try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+tb.addEventListener('click',function(){var n=dark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}paint()});
+paint();drawChips();draw();
+</script>
+</body>
+</html>
